@@ -1,2 +1,4 @@
 Welcome to the HWP wiki!
 # SUMMARY
+## 1. PRESENTATION
+## 2. HOW TO CONFIGURE HWP?
